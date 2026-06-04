@@ -1,0 +1,21 @@
+# Python Environments and Caches
+__pycache__/
+env/
+venv/
+.env
+
+# Frontend Dependencies
+node_modules/
+client/node_modules/
+
+# Machine Learning Artifacts & Data (Avoid uploading large files)
+*.pkl
+*.json
+data/raw/
+data/processed/
+models/
+api/artifacts/
+catboost_info/
+
+# System Files
+.DS_Store
